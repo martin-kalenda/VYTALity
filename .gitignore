@@ -1,6 +1,6 @@
 # ignore all
 *
-
+#
 # except for
 !LICENSE
 !README.md
