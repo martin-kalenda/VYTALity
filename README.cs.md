@@ -20,6 +20,6 @@ Požadavky jsou následující:
     4. procesorový čas potřebný pro výpočet
     5. počet provedených unit propagací
     6. počet uzlů prohledávaného binárního stromu
-
+  
 ## Použití
 TBD
